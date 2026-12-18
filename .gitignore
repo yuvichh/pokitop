@@ -1,0 +1,4 @@
+build/
+ios/Poketop.xcodeproj/
+.DS_Store
+*.xcuserstate
